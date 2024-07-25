@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmqlnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:frmqlnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmqlnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:frmqlnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|e:\\b\u00E1o c\u00E1o .net\\qlbansach\\frmadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:frmadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\qlhdon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:qlhdon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\qlsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:qlsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmqlbsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:frmqlbsach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\qlhdon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:qlhdon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E1DF78B-8DDB-435B-B06C-5D36F77930EF}|QLBanSach.csproj|solutionrelative:frmadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QLSach.cs",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\QLSach.cs",
+              "RelativeDocumentMoniker": "QLSach.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\QLSach.cs",
+              "RelativeToolTip": "QLSach.cs",
+              "ViewState": "AQIAAKsAAAAAAAAAAAAIwMYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T22:16:36.813Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmQLNV.cs [Design]",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmQLNV.cs",
+              "RelativeDocumentMoniker": "frmQLNV.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmQLNV.cs [Design]",
+              "RelativeToolTip": "frmQLNV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-21T00:13:15.426Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmQLBSach.cs [Design]",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmQLBSach.cs",
+              "RelativeDocumentMoniker": "frmQLBSach.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmQLBSach.cs [Design]",
+              "RelativeToolTip": "frmQLBSach.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T21:23:54.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmNhanVien.cs [Design]",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmNhanVien.cs",
+              "RelativeDocumentMoniker": "frmNhanVien.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmNhanVien.cs [Design]",
+              "RelativeToolTip": "frmNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T17:47:11.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmQLNV.cs",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmQLNV.cs",
+              "RelativeDocumentMoniker": "frmQLNV.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmQLNV.cs",
+              "RelativeToolTip": "frmQLNV.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-21T00:13:22.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmAdmin.cs [Design]",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmAdmin.cs",
+              "RelativeDocumentMoniker": "frmAdmin.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmAdmin.cs [Design]",
+              "RelativeToolTip": "frmAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T21:24:23.741Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmLogin.cs",
+              "RelativeDocumentMoniker": "frmLogin.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmLogin.cs",
+              "RelativeToolTip": "frmLogin.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABIAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-21T00:14:23.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmLogin.cs",
+              "RelativeDocumentMoniker": "frmLogin.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmLogin.cs [Design]",
+              "RelativeToolTip": "frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-21T00:14:21.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAAABIAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T14:32:20.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QLHDon.cs [Design]",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\QLHDon.cs",
+              "RelativeDocumentMoniker": "QLHDon.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\QLHDon.cs [Design]",
+              "RelativeToolTip": "QLHDon.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T21:26:14.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmNhanVien.cs",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmNhanVien.cs",
+              "RelativeDocumentMoniker": "frmNhanVien.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmNhanVien.cs",
+              "RelativeToolTip": "frmNhanVien.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAvwC0AAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T21:21:26.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "QLHDon.cs",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\QLHDon.cs",
+              "RelativeDocumentMoniker": "QLHDon.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\QLHDon.cs",
+              "RelativeToolTip": "QLHDon.cs",
+              "ViewState": "AQIAAGUAAAAAAAAAAAASwHMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T22:04:34.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmAdmin.cs",
+              "DocumentMoniker": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmAdmin.cs",
+              "RelativeDocumentMoniker": "frmAdmin.cs",
+              "ToolTip": "E:\\B\u00E1o c\u00E1o .Net\\QLBanSach\\frmAdmin.cs",
+              "RelativeToolTip": "frmAdmin.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAASwBUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T21:24:25.748Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+﻿CREATE DATABASE QLCUAHANGSACH
+GO
+USE QLCUAHANGSACH
+GO
+
+CREATE TABLE LOAISACH( 
+	MALOAI INT IDENTITY,
+	TENLOAI NVARCHAR (20),
+    CONSTRAINT PK_ML PRIMARY KEY (MALOAI)
+)
+GO
+CREATE TABLE SACH(
+	MASACH INT IDENTITY,
+	TENSACH NVARCHAR (50),
+	NGAYXUATBAN DATE,
+	NHAXUATBAN NVARCHAR (30),
+	TACGIA NVARCHAR (30),
+	MALOAI INT,
+	GIA INT,
+	CONSTRAINT PK_MS PRIMARY KEY (MASACH),
+	CONSTRAINT FK_SACH_LOAISACH FOREIGN KEY (MALOAI) REFERENCES LOAISACH(MALOAI) ON DELETE CASCADE ON UPDATE CASCADE
+)
+GO
+CREATE TABLE TAIKHOAN(
+	MATK INT IDENTITY,
+	TENDN VARCHAR (30),
+	MATKHAU VARCHAR (30),
+	EMAIL VARCHAR (30),
+	LOAITK INT,
+	CONSTRAINT PK_MATK PRIMARY KEY (MATK),
+)
+GO
+CREATE TABLE HOADON(
+	MAHD INT IDENTITY,
+	NGAYHD DATE,
+	TENKH NVARCHAR (30),
+	SDT INT,
+	CONSTRAINT PK_MHD PRIMARY KEY (MAHD),
+)
+GO
+CREATE TABLE CHITIETHOADON(
+	MAHD INT IDENTITY PRIMARY KEY,
+	MASACH INT,
+	TENSACH NVARCHAR (50),
+	SOLUONG INT,
+	TONGTIEN INT,
+	CONSTRAINT FK_CTHOADON_HOADON FOREIGN KEY (MAHD) REFERENCES HOADON(MAHD),
+	CONSTRAINT FK_CTHOADON_SACH FOREIGN KEY (MASACH) REFERENCES SACH(MASACH) ON DELETE CASCADE ON UPDATE CASCADE
+)
+GO
+CREATE TABLE NHANVIEN(
+	ID INT IDENTITY PRIMARY KEY,
+	HOTEN NVARCHAR(50),
+	EMAIL VARCHAR(50),
+	NGAYSINH DATE,
+	NGAYVAOLAM DATE,
+	GIOITINH NVARCHAR(5),
+	SĐT VARCHAR(10),
+	CCCD VARCHAR(12),
+	DIACHI NVARCHAR(50),
+	MATK INT,
+	CONSTRAINT FK_NHANVIEN_TAIKHOAN FOREIGN KEY (MATK) REFERENCES TAIKHOAN(MATK) ON DELETE CASCADE ON UPDATE CASCADE
+)
+GO
+INSERT INTO LOAISACH (TENLOAI) VALUES
+(N'Văn học'),
+(N'Khoa học'),
+(N'Tiểu thuyết'),
+(N'Tâm lý học'),
+(N'Lịch sử'),
+(N'Truyện tranh'),
+(N'Kinh dị');
+GO
+INSERT INTO SACH (TENSACH, NGAYXUATBAN, NHAXUATBAN, TACGIA , MALOAI, GIA) VALUES
+-- Văn học
+(N'Cuốn theo chiều gió', '2023-01-01', N'NXB Trẻ', N'Margaret Mitchell',1, 150000),
+(N'Truyện Kiều', '2022-05-15', N'NXB Văn Học', N'Nguyễn Du',1, 120000),
+(N'Những người khốn khổ', '2020-11-20', N'NXB Văn Học', N'Victor Hugo',1, 250000),
+-- Khoa học
+(N'Toán học cao cấp', '2022-05-15', N'NXB Khoa Học', N'Nguyễn Thị Diễm My',2, 200000),
+(N'Vật lý đại cương', '2021-03-10', N'NXB Khoa Học', N'Nguyễn Đức Trọng',2, 180000),
+(N'Hoá học cơ bản', '2020-09-05', N'NXB Giáo Dục', N'Trần Lâm Minh',2, 170000),
+-- Tiểu thuyết
+(N'Những đứa trẻ khốn khổ', '2019-12-10', N'NXB Thanh Niên', N'Sơn Thúy An',3, 210000),
+(N'Tôi thấy hoa vàng trên cỏ xanh', '2018-08-22', N'NXB Trẻ', N'Nguyễn Nhật Ánh',3, 190000),
+(N'Cuộc đời kỳ lạ', '2017-07-14', N'NXB Phụ Nữ', N'Nguyễn Vạn Năng',3, 160000),
+-- Tâm lý học
+(N'Tâm lý học lứa tuổi', '2021-08-30', N'NXB Giáo Dục', N'Nguyễn Thị Mỹ Nga',4, 180000),
+(N'Tâm lý học xã hội', '2020-05-20', N'NXB Khoa Học', N'Nguyễn Ngọc Nga',4, 150000),
+(N'Tâm lý học tội phạm', '2019-02-15', N'NXB Công An', N'Nguyễn Văn Hiếu',4, 170000),
+-- Lịch sử
+(N'Lịch sử thế giới', '2019-12-10', N'NXB Lịch Sử', N'Trần Thị Kim Ngân',5, 220000),
+(N'Lịch sử Việt Nam', '2018-11-01', N'NXB Giáo Dục', N'Lê Thị Hạnh Hiền',5, 200000),
+(N'Lịch sử Đông Nam Á', '2017-04-15', N'NXB Trẻ', N'Trần Phan An Trường',5, 210000),
+-- Truyện tranh
+(N'Con Mèo Đen', '2010-07-22', N'NXB Kim Ngưu', N'Sơn Thúy An',6, 120000),
+(N'Sau Lưng Bạn Là Ai Thế Nhỉ?', '2009-10-03', N'NXB Ngọc Nữ', N'Nguyễn Thị Diễm My',6, 80000),
+(N'Làng Gốm Bát Tràng', '2008-05-15', N'NXB Cộng Đồng Mạng', N'Trần Lâm Minh',6, 69000),
+-- Kinh dị
+(N'IT', '2018-01-01', N'NXB Hội Nhà Văn', N'Stephen King',7, 300000),
+(N'The Shining', '2017-05-05', N'NXB Hội Nhà Văn', N'Stephen King',7, 280000),
+(N'Trò chơi sinh tử', '2016-09-09', N'NXB Trẻ', N'Stephen King',7, 260000);
+GO
+INSERT INTO NHANVIEN (HOTEN, EMAIL, NGAYSINH, NGAYVAOLAM, GIOITINH, SĐT, CCCD, DIACHI, MATK)
+VALUES
+ (N'Nguyễn Văn An', 'anvn@gmail.com', '1990-01-01', '2023-06-20', N'NAM', '0123456789', '123456789012', N'Vĩnh Long', (SELECT MATK FROM TAIKHOAN WHERE TENDN = 'user1')),
+ (N'Lê Thị Ngọc Hân', 'hanltn@gmail.com', '1995-05-15', '2024-01-10', N'NỮ', '9876543210', '098765432101', N'Hà Nội', (SELECT MATK FROM TAIKHOAN WHERE TENDN = 'user2')),
+ (N'Trần Minh Hải', 'haitm@gmail.com', '2000-12-31', '2023-08-01', N'NAM', '1122334455', '223344556677', N'TPHCM', (SELECT MATK FROM TAIKHOAN WHERE TENDN = 'user3')),
+ (N'Nguyễn Văn Nam', 'namnv@gmail.com', '1998-07-24', '2024-02-15', N'NAM', '0345678910', '345678910123', N'Cần Thơ', (SELECT MATK FROM TAIKHOAN WHERE TENDN = 'user4')),
+ (N'Lê Thị Hoa', 'hoalt@gmail.com', '2002-03-08', '2024-04-03', N'NỮ', '0987654321', '987654321012', N'Đà Nẵng', (SELECT MATK FROM TAIKHOAN WHERE TENDN = 'user5'));
+GO
+delete NHANVIEN
+INSERT INTO TAIKHOAN (TENDN, MATKHAU, EMAIL, LOAITK) VALUES
+('user1', 'user1@A', 'anvn@gmail.com', 1),
+('user2', 'user2@A', 'hanltn@gmail.com', 1),
+('admin1', 'admin1@A', 'admin1@gmail.com', 0),
+('user3', 'user3@A', 'haitm@gmail.com', 1),
+('admin2', 'admin2@A', 'admin2@gmail.com', 0),
+('user4', 'user4@A', 'haitm@gmail.com', 1),
+('user5', 'user5@A', 'hoalt@gmail.com', 1);
+GO
+INSERT INTO HOADON (NGAYHD, TENKH, SDT) VALUES
+('2024-01-15', N'Trần Thanh Ngân', 0944540182),
+('2024-02-20', N'Võ Hoài Bảo', 0328762472),
+('2024-03-05', N'Trần Đức Bo', 0923532034),
+('2024-04-10', N'Hồ Hoàng Phúc ', 0702708583),
+('2024-05-25', N'Nguyễn Đức Duy', 0355699586),
+('2024-06-11', N'Nguyễn Thị Ngọc Bơ', 0973805310);
+GO
+INSERT INTO CHITIETHOADON (MAHD,MASACH,TENSACH, SOLUONG, TONGTIEN) VALUES
+(1,1,N'Cuốn theo chiều gió', 2, 300000),
+(1,3,N'Những người khốn khổ', 1, 250000),
+(2,5,N'Vật lý đại cương', 1, 180000),
+(2,2,N'Truyện Kiều', 2, 240000),
+(3,4,N'Toán học cao cấp', 2, 400000),
+(3,16,N'Sau Lưng Bạn Là Ai Thế Nhỉ?', 1, 80000),
+(4,13,N'Lịch sử thế giới', 1, 220000),
+(4,8,N'Tôi thấy hoa vàng trên cỏ xanh', 2, 380000),
+(5,21,N'Trò chơi sinh tử', 1, 260000),
+(5,10,N'Tâm lý học lứa tuổi', 2, 360000),
+(6,17,N'Con Mèo Đen', 2, 240000),
+(6,18,N'Làng Gốm Bát Tràng', 3, 207000);
+GO
+-- Thêm sách
+CREATE PROC THEM_SACH
+	@TENSACH NVARCHAR (50), 
+	@NGAYXUATBAN DATE, 
+	@NHAXUATBAN NVARCHAR (30), 
+	@TACGIA NVARCHAR (30), 
+	@GIA INT
+AS 
+	BEGIN 
+		INSERT INTO SACH(TENSACH,NGAYXUATBAN,NHAXUATBAN,TACGIA,GIA) VALUES(@TENSACH,@NGAYXUATBAN,@NHAXUATBAN,@TACGIA,@GIA);
+	END
+GO
+-- Cập nhật sách
+CREATE PROC CAP_NHAT_SACH
+    @MASACH INT, 
+    @TENSACH NVARCHAR(50), 
+    @NGAYXUATBAN DATE, 
+    @NHAXUATBAN NVARCHAR(30), 
+    @TACGIA NVARCHAR(30), 
+    @GIA INT
+AS
+	BEGIN
+		UPDATE SACH
+		SET 
+			TENSACH = @TENSACH,
+			NGAYXUATBAN = @NGAYXUATBAN,
+			NHAXUATBAN = @NHAXUATBAN,
+			TACGIA = @TACGIA,
+			GIA = @GIA
+		WHERE MASACH = @MASACH;
+	END
+GO
+-- Xóa sách
+CREATE PROCEDURE XOA_SACH
+    @MASACH INT
+AS
+	BEGIN
+		DELETE FROM SACH
+		WHERE MASACH = @MASACH;
+	END
+GO
+-- Thêm loại sách
+CREATE PROC THEM_LOAI_SACH
+	@TENLOAI NVARCHAR (20) 
+AS 
+	BEGIN 
+		INSERT INTO LOAISACH(TENLOAI) VALUES(@TENLOAI);
+	END
+GO
+-- Cập nhật loại sách
+CREATE PROC CAP_NHAT_LOAI_SACH
+    @MALOAI INT, 
+    @TENLOAI NVARCHAR(20)
+AS
+	BEGIN
+		UPDATE LOAISACH
+		SET 
+			TENLOAI = @TENLOAI
+		WHERE MALOAI = @MALOAI;
+	END
+GO
+-- Xóa loại sách
+CREATE PROCEDURE XOA_LOAI_SACH
+    @MALOAI INT
+AS
+	BEGIN
+		DELETE FROM LOAISACH
+		WHERE MALOAI = @MALOAI;
+	END
+GO
+-- Đăng ký tài khoản
+CREATE PROC DANG_KY_TK
+	@TENDN VARCHAR(30),  
+    @MATKHAU VARCHAR(30),
+@EMAIL VARCHAR(30), 
+    @LOAITK INT
+AS 
+	BEGIN 
+		INSERT INTO TAIKHOAN(TENDN,MATKHAU,EMAIL,LOAITK) VALUES(@TENDN,@MATKHAU,@EMAIL,@LOAITK);
+	END
+GO
+-- Cập nhật tài khoản
+CREATE PROC CAP_NHAT_TK
+    @MATK INT, 
+    @TENDN VARCHAR(30),  
+    @MATKHAU VARCHAR(30), 
+    @EMAIL VARCHAR(30), 
+    @LOAITK INT
+AS
+	BEGIN
+		UPDATE TAIKHOAN
+		SET 
+			TENDN = @TENDN,
+			MATKHAU = @MATKHAU,
+			EMAIL = @EMAIL,
+			LOAITK = @LOAITK
+		WHERE MATK = @MATK;
+	END
+GO
+-- Xóa tài khoản
+CREATE PROCEDURE XOA_TK
+    @MATK INT
+AS
+	BEGIN
+		DELETE FROM TAIKHOAN
+		WHERE MATK = @MATK;
+	END
+GO
+-- Thêm hóa đơn
+CREATE PROC THEM_HOA_DON
+	@NGAYHD DATE,  
+	@TENKH NVARCHAR (30), 
+	@SDT INT
+AS 
+	BEGIN 
+		INSERT INTO HOADON(NGAYHD,TENKH,SDT) VALUES(@NGAYHD,@TENKH,@SDT);
+	END
+Go
+-- Cập nhật hóa đơn
+CREATE PROC CAP_NHAT_HOA_DON
+    @MAHD INT, 
+    @NGAYHD DATE,  
+    @TENKH NVARCHAR(30), 
+    @SDT INT
+AS
+	BEGIN
+		UPDATE HOADON
+		SET 
+			NGAYHD = @NGAYHD,
+			TENKH = @TENKH,
+			SDT = @SDT
+		WHERE MAHD = @MAHD;
+	END
+GO
+-- Xóa hóa đơn
+CREATE PROCEDURE XOA_HOA_DON
+    @MAHD INT
+AS
+	BEGIN
+		DELETE FROM HOADON
+		WHERE MAHD = @MAHD;
+	END
+GO
+
+SELECT hd.MAHD, hd.NGAYHD, hd.TENKH, cthd.TENSACH, cthd.SOLUONG, cthd.TONGTIEN
+FROM HOADON hd join CHITIETHOADON cthd on hd.MAHD = cthd.MAHD
+
