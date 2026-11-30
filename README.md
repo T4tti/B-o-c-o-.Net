@@ -1,1 +1,1 @@
-Exercise on building bookstore management software using DotNet framework 🎈🎈
+Exercise on building bookstore management software using DotNet framework
